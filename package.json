@@ -4,9 +4,9 @@
   "description": "API simples de produtos para processo seletivo frontend.",
   "main": "src/server.js",
   "scripts": {
-    "dev": "node --watch src/server.js",
-    "start": "node src/server.js",
-    "test": "node --test"
+    "backend": "node --watch src/server.js",
+    "dev": "vite",
+    "build": "vite build"
   },
   "keywords": [
     "api",
@@ -17,8 +17,17 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
+    "@tanstack/react-query": "^5.101.0",
+    "axios": "^1.18.0",
     "cors": "^2.8.5",
     "express": "^4.19.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-hook-form": "^7.79.0",
     "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.2",
+    "vite": "^8.0.16"
   }
 }
